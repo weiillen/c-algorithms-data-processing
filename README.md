@@ -49,10 +49,6 @@ The Blackjack simulation is included for completeness and development history, b
 ```text
 .
 ├── README.md
-├── ORIGINAL_FILE_MANIFEST.tsv
-├── docs/
-│   ├── BUILD_CHECK.md
-│   └── CURATION.md
 └── projects/
     ├── 01-unit-conversion/
     ├── ...
