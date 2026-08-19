@@ -4,7 +4,6 @@ A curated portfolio of original C implementations covering algorithmic enumerati
 
 The repository is organized to show progression from foundational control-flow exercises to larger programs that use modular functions, dynamic memory, data structures, and binary files.
 
-> **Source preservation:** every included `.c` file is a byte-for-byte copy of the uploaded file. No source code was fixed, refactored, reformatted, renamed internally, or silently improved. SHA-256 checksums are recorded in [`ORIGINAL_FILE_MANIFEST.tsv`](ORIGINAL_FILE_MANIFEST.tsv).
 
 ## Featured implementations
 
