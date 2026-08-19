@@ -59,7 +59,7 @@ Each project contains its own README and an unchanged primary source file under 
 
 ## Building the programs
 
-Each project README contains the exact compile and run commands for that implementation. The primary source files were checked with GCC 14.2.0 in C11 mode. All thirteen primary sources compiled successfully; detailed results and warning notes are in [`docs/BUILD_CHECK.md`](docs/BUILD_CHECK.md).
+Each project README contains the exact compile and run commands for that implementation. The primary source files were checked with GCC 14.2.0 in C11 mode.
 
 ## Portfolio framing
 
