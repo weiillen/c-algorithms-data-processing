@@ -61,13 +61,6 @@ Each project contains its own README and an unchanged primary source file under 
 
 Each project README contains the exact compile and run commands for that implementation. The primary source files were checked with GCC 14.2.0 in C11 mode.
 
-## Portfolio framing
-
-These programs were developed during an introductory programming sequence and are presented as a progression portfolio rather than as independent research. The value of the collection is in the increasing implementation complexity: from arithmetic and control flow to permutation algorithms, structured records, linked lists, dynamic allocation, file parsing, and pixel-level processing.
-
-## Privacy note
-
-The original academic headers, including the student identifier and name embedded in the source comments, remain unchanged to preserve source integrity. Review them before publishing the repository publicly.
 
 ## License
 
